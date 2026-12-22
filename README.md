@@ -24,7 +24,7 @@ python3 -m http.server 8000
 2. افتح مشروع Pages الحالي أو أنشئ مشروعًا جديدًا، ثم اختر **Connect to Git** أو **Import an existing Git repository**.
 3. اختر المستودع `mstfyaslman/My-Music-and-Nogoum-FM-100.6-`.
 4. اضبط **Production branch** على `main`.
-5. اختر **Framework preset: None`** (موقع HTML/CSS/JS ثابت).
+5. اختر **Framework preset: None** (موقع HTML/CSS/JS ثابت).
 6. اجعل **Build command** هو `exit 0`، و**Build output directory** هو `.` (جذر المستودع الذي يحتوي على `index.html`).
 7. اضغط **Save and Deploy**، وانتظر حتى تصبح حالة النشر **Success**، ثم افتح رابط `pages.dev` وتحقق من ظهور النسخة الجديدة.
 
