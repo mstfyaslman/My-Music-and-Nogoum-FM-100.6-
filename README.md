@@ -16,6 +16,22 @@ python3 -m http.server 8000
 
 ثم افتح `http://localhost:8000`.
 
+## النشر على Cloudflare Pages عبر GitHub
+
+المصدر الصحيح لهذه النسخة هو هذا المستودع، والملفات الجاهزة للنشر موجودة في الجذر بجوار `index.html`.
+
+1. افتح لوحة Cloudflare ثم **Workers & Pages**.
+2. افتح مشروع Pages الحالي أو أنشئ مشروعًا جديدًا، ثم اختر **Connect to Git** أو **Import an existing Git repository**.
+3. اختر المستودع `mstfyaslman/My-Music-and-Nogoum-FM-100.6-`.
+4. اضبط **Production branch** على `main`.
+5. اختر **Framework preset: None`** (موقع HTML/CSS/JS ثابت).
+6. اجعل **Build command** هو `exit 0`، و**Build output directory** هو `.` (جذر المستودع الذي يحتوي على `index.html`).
+7. اضغط **Save and Deploy**، وانتظر حتى تصبح حالة النشر **Success**، ثم افتح رابط `pages.dev` وتحقق من ظهور النسخة الجديدة.
+
+إذا كان مشروع `mymusic-egypt.pages.dev` مرتبطًا بمستودع آخر، افتح إعدادات المشروع ثم **Settings > Builds & deployments > Git repository** وتحقق من ربطه بالمستودع أعلاه. لا يكفي وجود رابط الموقع في README أو إعداد `homepage` داخل GitHub لإثبات الربط.
+
+مرجع إعدادات Cloudflare الرسمي: https://developers.cloudflare.com/pages/get-started/git-integration/
+
 ## الرفع إلى GitLab
 
 أنشئ مشروعًا فارغًا، فك ضغط ZIP، ثم ارفع الملفات الخمسة إلى المستودع أو نفّذ:
