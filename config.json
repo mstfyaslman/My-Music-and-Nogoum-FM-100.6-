@@ -1,0 +1,22 @@
+{
+  "brand": {
+    "name": "MyMusic",
+    "station": "نجوم FM",
+    "frequency": "100.6",
+    "proposalStatus": "تصور شراكة أولي — غير رسمي وغير معتمد"
+  },
+  "officialLinks": {
+    "radioHome": "https://www.nogoumfm.net/",
+    "radioLive": "https://www.nogoumfm.net/live-radio-stream/",
+    "mymusic": "https://mymusic-egypt.pages.dev/"
+  },
+  "ticker": [
+    "MyMusic × نجوم FM 100.6 — تصور شراكة ومحتوى تجريبي",
+    "مجتمع للمبدعين: نشر، متابعة، قنوات وفرص رعاية مقترحة",
+    "هذا النموذج مستقل وغير معتمد من المحطة"
+  ],
+  "earnings": {
+    "currency": "EGP",
+    "defaultCpm": 0
+  }
+}

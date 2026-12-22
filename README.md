@@ -1,5 +1,40 @@
-# MyMusic Egypt × Nogoum FM 100.6
+# MyMusic × نجوم FM 100.6 — نموذج عرض
 
-Approved source package: `MyMusic-GitLab-ready.zip`.
+هذا نموذج تجريبي مستقل لعرض تصور شراكة محتملة. الألوان مستوحاة من لقطة نجوم FM التي أرسلها المستخدم، لكن الصفحة لا تستخدم الشعار الرسمي ولا تدّعي اعتماد المحطة أو وجود شراكة قائمة. لا تحتوي على أي إشعارات أو علامات مانوس داخل واجهة الموقع.
 
-The ZIP archive contains the six project files, including the website source and `.gitlab-ci.yml` deployment configuration. Extract the archive contents into the repository root before enabling GitLab Pages. This repository is dedicated to MyMusic and is separate from Stream Wallet.
+## الملفات
+
+`index.html` للصفحة، `styles.css` للتصميم، `app.js` للتفاعلات التجريبية، `config.json` للروابط، وهذا الدليل.
+
+## التشغيل محليًا
+
+بعد فك الضغط، شغّل داخل المجلد:
+
+```bash
+python3 -m http.server 8000
+```
+
+ثم افتح `http://localhost:8000`.
+
+## الرفع إلى GitLab
+
+أنشئ مشروعًا فارغًا، فك ضغط ZIP، ثم ارفع الملفات الخمسة إلى المستودع أو نفّذ:
+
+```bash
+git init
+git add index.html styles.css app.js config.json README.md
+git commit -m "Add MyMusic partnership concept"
+git branch -M main
+git remote add origin https://gitlab.com/USERNAME/PROJECT.git
+git push -u origin main
+```
+
+استبدل `USERNAME/PROJECT` برابط مشروعك. رفع ZIP وحده لا يفك محتوياته تلقائيًا داخل GitLab.
+
+## ما يعمل في النموذج
+
+تعمل واجهات النشر والإعجاب والتعليق والمشاركة والمتابعة وطلبات الصداقة والمراسلة التجريبية محليًا في المتصفح، وتظهر بطاقة غرفة استماع توضيحية بلا بث مباشر. تعمل بطاقات إنشاء القنوات والحاسبة التقديرية، كما تظهر نماذج للدعاية والرعاية. رابط البث يفتح صفحة نجوم FM الرسمية.
+
+## ما لا يعمل كخدمة حقيقية
+
+لا توجد حسابات حقيقية أو مزامنة بين الزوار أو شات حي أو غرف صوتية مباشرة أو بث فيديو/صوت أو تحليلات مشاهدة حقيقية أو نظام إعلانات/دفعات. الرسائل وطلبات الصداقة والمنشورات والتفاعلات محلية على الجهاز، والأرباح تقديرية وليست ضمانًا. قبل إطلاق عام متعدد المستخدمين يلزم خادم وقاعدة بيانات ومصادقة ومراجعة الخصوصية والأمان وإشراف المحتوى. يلزم الحصول على موافقة وترخيص من أصحاب العلامة قبل تقديم الموقع كخدمة رسمية أو استخدام شعارهم.
