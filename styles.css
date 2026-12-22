@@ -184,3 +184,55 @@ body{background:radial-gradient(ellipse at 65% 28%,rgba(52,50,103,.34),transpare
 
 html,body{overflow-x:clip}
 .category-tabs,.stories-row{max-width:100%;min-width:0}
+
+ 
+/* MyMusic + Nogoum FM unified brand palette */
+:root {
+  --bg: #07152f;
+  --bg-soft: #0a1b39;
+  --panel: #0d2042;
+  --panel-2: #102a53;
+  --blue: #12305d;
+  --blue-light: #1d447a;
+  --yellow: #ffd52a;
+  --yellow-soft: #ffe781;
+  --magenta: #c2185b;
+  --pink: #f25596;
+  --purple: #a020f0;
+  --purple-bright: #9b30ff;
+  --white: #f7f9ff;
+  --muted: #b9c5dc;
+  --line: rgba(191, 211, 245, .16);
+}
+body {
+  background:
+    radial-gradient(ellipse at 12% 12%, rgba(160,32,240,.22), transparent 34%),
+    radial-gradient(ellipse at 88% 35%, rgba(194,24,91,.20), transparent 36%),
+    linear-gradient(180deg, #07152f 0%, #0a1b39 52%, #07152f 100%);
+}
+.brand-name > span { color: var(--purple-bright); }
+.brand-mark { border-color: rgba(255,213,42,.72); background: linear-gradient(145deg,rgba(160,32,240,.24),rgba(18,48,93,.42)); }
+.brand-mark span { background: var(--yellow); }
+.proposal-ribbon { background: #102a53; border-bottom: 1px solid rgba(255,213,42,.28); }
+.station-nav { background: linear-gradient(90deg,#07152f,#12305d,#07152f); border-color: rgba(255,213,42,.28); }
+.station-nav a b, .ticker-frequency, .radio-onair, .radio-card-footer b { color: var(--yellow); }
+.header-live, .live-dot { color: var(--yellow); }
+.button-primary, .button-ad, .chat-form button, .comment-form button {
+  background: linear-gradient(110deg,var(--purple),var(--magenta),var(--pink));
+  border-color: transparent;
+}
+.button-primary:hover, .button-ad:hover { filter: brightness(1.12); }
+.button-secondary { border-color: rgba(160,32,240,.65); }
+.main-nav a:hover, .card-link, .ad-link { color: var(--pink); }
+.section-heading .eyebrow, .eyebrow { color: var(--yellow-soft); }
+.post-actions button:hover, .post-actions .like-button[aria-pressed=true] { color: var(--pink); }
+.follow-button { border-color: var(--pink); }
+.follow-button[aria-pressed=true], .friend-request-button[aria-pressed=true] { background: var(--magenta); border-color: var(--magenta); }
+.creator-avatar.avatar-violet { background: linear-gradient(135deg,var(--purple),var(--magenta)); }
+.creator-avatar.avatar-pink { background: linear-gradient(135deg,var(--pink),var(--purple-bright)); }
+.ad-card-main { border-color: rgba(194,24,91,.55); background: radial-gradient(circle at 88% 5%,rgba(194,24,91,.34),transparent 38%),linear-gradient(135deg,#12305d,#21133f); }
+.ad-icon, .ad-icon-pink { background: linear-gradient(135deg,rgba(160,32,240,.32),rgba(194,24,91,.3)); }
+.radio-play { color: #07152f; background: linear-gradient(135deg,var(--yellow),var(--yellow-soft)); }
+.bottom-player { border-top-color: rgba(255,213,42,.32); }
+.button-player { background: linear-gradient(110deg,var(--purple),var(--magenta)); }
+:focus-visible { outline-color: var(--yellow); }
