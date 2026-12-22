@@ -236,3 +236,175 @@ body {
 .bottom-player { border-top-color: rgba(255,213,42,.32); }
 .button-player { background: linear-gradient(110deg,var(--purple),var(--magenta)); }
 :focus-visible { outline-color: var(--yellow); }
+
+
+/* MyMusic station-inspired redesign: visual language based on Code95's published Nogoum FM portfolio preview. */
+:root{
+  --bg:#f3f5f8;--bg-soft:#ffffff;--panel:#ffffff;--panel-2:#edf2f8;
+  --blue:#1a3058;--blue-light:#3874b0;--yellow:#f5a623;--yellow-soft:#ffc65c;
+  --magenta:#b61e70;--pink:#df4b9b;--white:#18263b;--muted:#66758b;
+  --line:rgba(26,48,88,.14);--green:#2ca77a;--radius:18px;
+  color-scheme:light;
+}
+html{scroll-padding-top:105px}
+body{
+  color:var(--white);
+  background:
+    radial-gradient(ellipse at 85% 5%,rgba(56,116,176,.10),transparent 34%),
+    linear-gradient(180deg,#eef2f6 0%,#f8f9fb 45%,#eef2f6 100%);
+}
+.proposal-ribbon{
+  min-height:30px;color:#fff;background:#14294b;
+  border-bottom:1px solid rgba(245,166,35,.35);font-size:10px;letter-spacing:.1px
+}
+.proposal-dot{background:var(--yellow);box-shadow:0 0 0 4px rgba(245,166,35,.16)}
+.site-header{background:rgba(26,48,88,.98);border-bottom:3px solid var(--yellow);box-shadow:0 7px 24px rgba(17,37,69,.14)}
+.header-inner{min-height:78px}
+.brand-name,.brand-name small{color:#fff}
+.brand-name>span{color:var(--yellow)}
+.brand-name small{font-size:8px;letter-spacing:.7px;opacity:.8}
+.brand-mark{border-color:rgba(245,166,35,.65);background:linear-gradient(145deg,rgba(56,116,176,.7),rgba(26,48,88,.9))}
+.brand-mark span{background:var(--yellow)}
+.main-nav a{color:#f0f4fa}
+.main-nav a:hover{color:var(--yellow)}
+.header-live{color:#fff;border:0;border-radius:9px;background:var(--yellow);box-shadow:0 5px 14px rgba(245,166,35,.2)}
+.header-live .live-dot{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.2)}
+.station-nav{background:#fff;border-bottom:1px solid var(--line)}
+.station-nav a{color:var(--blue);font-weight:900}
+.station-nav a+a{border-color:var(--line)}
+.station-nav b{color:var(--yellow);font-weight:900}
+.headphones{color:var(--blue-light)}.screen{color:var(--magenta)}
+.ticker{background:#e7edf5;border-bottom:1px solid var(--line)}
+.ticker-label,.ticker-frequency{color:var(--blue)}
+.ticker-window p{color:#34445d}
+.live-dot{background:var(--yellow);box-shadow:0 0 0 4px rgba(245,166,35,.16)}
+.hero{
+  width:min(1240px,calc(100% - 36px));max-width:1240px;
+  min-height:440px;margin-top:26px;margin-bottom:28px;padding:28px;
+  grid-template-columns:minmax(280px,.82fr) minmax(0,1.18fr);
+  border:1px solid rgba(26,48,88,.12);border-radius:24px;
+  background:linear-gradient(115deg,#fff 0%,#f6f8fb 55%,#e7edf5 100%);
+  box-shadow:0 18px 48px rgba(26,48,88,.09)
+}
+.hero h1{color:var(--blue);font-size:clamp(37px,5.3vw,61px)}
+.hero h1 span{color:var(--blue-light)}
+.hero-x{color:var(--magenta)!important}
+.eyebrow{color:var(--blue-light)}
+.hero-description{color:#66758b}
+.hero-proof{color:#687991}
+.button-primary{color:#fff;background:var(--yellow);border-color:var(--yellow);box-shadow:0 8px 20px rgba(245,166,35,.2)}
+.button-primary:hover{background:#e99412}
+.button-secondary{color:var(--blue);border-color:rgba(26,48,88,.25);background:#fff}
+.button-secondary:hover{border-color:var(--blue-light)}
+.hero-art{min-height:340px}
+.hero-art:before{background:radial-gradient(ellipse,rgba(56,116,176,.18),transparent 70%)}
+.hero-radio-card{
+  width:min(100%,700px);min-height:300px;padding:28px 30px 18px;
+  border:1px solid rgba(255,255,255,.2);border-radius:22px;
+  background:linear-gradient(125deg,#1a3058 0%,#244875 64%,#172b4e 100%);
+  box-shadow:0 22px 48px rgba(26,48,88,.25)
+}
+.radio-onair{color:#fff;background:var(--magenta)}
+.radio-copy h2{color:#fff}
+.radio-overline{color:#ffc65c}
+.radio-play{color:#fff;background:var(--yellow);box-shadow:0 12px 28px rgba(245,166,35,.3)}
+.radio-spectrum i{background:linear-gradient(135deg,var(--magenta),var(--yellow))}
+.radio-volume{color:#fff}
+.volume-track{background:rgba(255,255,255,.22)}
+.volume-track i{background:var(--yellow)}
+.volume-knob{background:var(--yellow)}
+.radio-card-footer{color:#f2f5fa}
+.radio-card-footer b,.radio-card-footer a{color:#ffc65c}
+.hero-signal{color:#5c6c83}
+.content-section{padding-block:58px}
+.section-heading h2,.assistant-intro h2,.partnership-inner h2{color:var(--blue)}
+.section-heading p:not(.eyebrow){color:#6a7890}
+.category-tab,.magazine-tab{color:#52627a;border-color:rgba(26,48,88,.17);background:#fff}
+.category-tab:hover,.magazine-tab:hover,.category-tab.is-active,.magazine-tab.is-active{color:#fff;border-color:var(--magenta);background:var(--magenta)}
+.discover-card,.panel,.magazine-card,.schedule-card,.ad-card{
+  color:var(--white);background:#fff;border-color:rgba(26,48,88,.13);
+  box-shadow:0 9px 25px rgba(26,48,88,.055)
+}
+.card-copy h3,.post-meta b,.creator-info b,.aside-heading h3,.list-heading h3{color:var(--blue)}
+.card-copy p,.post-body p,.creator-info small,.aside-footnote{color:#687991}
+.cover-art{background:linear-gradient(135deg,#1a3058,#3874b0)}
+.cover-violet{background:linear-gradient(135deg,#1a3058,#3874b0)}
+.cover-blue{background:linear-gradient(135deg,#244875,#5b91c7)}
+.cover-amber{background:linear-gradient(135deg,#a52c70,#e56b9d)}
+.cover-green{background:linear-gradient(135deg,#254d70,#3e8b91)}
+.card-kicker,.magazine-date,.text-link,.card-link{color:var(--magenta)}
+.community-section,.magazine-section{
+  color:var(--white);background:#e9eef5;
+  border-block:1px solid rgba(26,48,88,.08)
+}
+.stories-row{padding-bottom:8px}
+.story{color:var(--blue)}
+.story-ring{border-color:var(--magenta)}
+.story-ring span{color:#fff;background:var(--blue)}
+.composer,.post-card,.creator-panel,.chat-panel,.community-extra-panel,.creator-tools,.channel-form,.assistant-form{
+  background:#fff;border-color:rgba(26,48,88,.14)
+}
+.composer label,.channel-form label,.assistant-form label{color:var(--blue)}
+.composer-row input,.channel-form input,.channel-form select,.assistant-form input,.assistant-form select,
+.chat-contact-row select,.chat-form input,.comment-form input{
+  color:#24344d;background:#f5f7fa;border:1px solid rgba(26,48,88,.17)
+}
+.composer-tools{color:#738198}
+.post-card{background:#fff}
+.post-avatar,.creator-avatar{box-shadow:0 0 0 2px #fff}
+.post-meta span,.post-stats{color:#8290a4}
+.post-actions{border-color:var(--line)}
+.post-actions button{color:#5c6c83}
+.post-actions button:hover,.post-actions .like-button[aria-pressed=true]{color:var(--magenta)}
+.comment-item{color:#34445d;background:#f0f3f7}
+.comment-form button,.chat-form button{color:#fff;background:var(--magenta)}
+.follow-button{color:var(--blue);border-color:var(--blue-light);background:#fff}
+.follow-button[aria-pressed=true],.friend-request-button[aria-pressed=true]{color:#fff;background:var(--magenta);border-color:var(--magenta)}
+.chat-messages{background:#f1f4f8}
+.chat-bubble{color:#fff;background:var(--blue-light)}
+.chat-bubble.mine{background:var(--magenta)}
+.room-preview{border-color:var(--line)}
+.channels-section{background:#f7f8fa}
+.estimate-box{border-color:rgba(245,166,35,.35);background:#fff8e9}
+.estimate-box strong,.channel-earning{color:#b66b00}
+.ads-section{color:var(--white);background:#e9eef5;border-color:var(--line)}
+.ad-card{background:#fff}
+.ad-card-main{background:linear-gradient(135deg,#1a3058,#3874b0);border-color:rgba(26,48,88,.3)}
+.ad-card-main h3,.ad-card-main p{color:#fff}
+.ad-tag{color:var(--magenta)}
+.ad-card-main .ad-tag{color:#ffc65c}
+.ad-icon,.ad-icon-pink{color:#fff;background:var(--blue-light)}
+.button-ad{color:#fff;background:var(--yellow)}
+.ad-link{color:var(--magenta)}
+.magazine-card h3{color:var(--blue)}
+.assistant-section{color:var(--white)}
+.idea-output{color:#40516b;background:#f2f5f8;border-color:var(--line)}
+.partnership-section{background:linear-gradient(120deg,#1a3058,#294e7d)}
+.partnership-inner h2,.partnership-inner .eyebrow{color:#fff}
+.partnership-inner p{color:#e0e8f2}
+.partner-links a{border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.08)}
+.partner-links b{color:#ffc65c}
+.site-footer{color:#e8edf5;background:#14294b}
+.site-footer .brand-name,.site-footer .brand-name small{color:#fff}
+.site-footer p,.footer-bottom{color:#b9c7da}
+.bottom-player{background:rgba(20,41,75,.98);border-top:2px solid var(--yellow)}
+.bottom-player-brand{color:#fff}
+.mini-radio-icon{color:#fff;background:var(--magenta)}
+.button-player{color:#fff;background:var(--yellow)}
+.button-player:hover{background:#e99412}
+.feature-dialog{color:#fff;background:#1a3058;border-color:rgba(245,166,35,.4)}
+.dialog-symbol{color:#fff;background:var(--yellow)}
+.toast{color:#fff;background:#1a3058;border-color:var(--yellow)}
+.menu-toggle{color:#fff;background:#294e7d}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr 1fr;padding:20px}
+}
+@media(max-width:660px){
+  .hero{grid-template-columns:1fr;width:calc(100% - 22px);padding:17px;margin-top:12px;border-radius:17px}
+  .hero-art{min-height:260px}
+  .hero-radio-card{padding:19px 15px 14px}
+  .main-nav{background:#1a3058;border-color:rgba(255,255,255,.16)}
+  .station-nav a{font-size:10px}
+  .section-heading h2{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){.live-dot{animation:none}}
