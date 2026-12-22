@@ -4,7 +4,7 @@ const DEFAULT_CONFIG = {
     radioLive: 'https://www.nogoumfm.net/live-radio-stream/',
     mymusic: 'https://mymusic-egypt.pages.dev/'
   },
-  ticker: ['MyMusic × نجوم FM 100.6 — نموذج عرض تجريبي']
+  ticker: ['MyMusic × نجوم FM 100.6 — موسيقى • أخبار • فيديو • مجتمع']
 };
 const CHANNELS_KEY = 'mymusic-egypt-channels-v3';
 const SOCIAL_KEY = 'mymusic-egypt-social-demo-v4';
@@ -372,8 +372,58 @@ function initAssistant() {
     output.textContent = suggestions[type] || suggestions['فكرة محتوى'];
   });
 }
+
+function initSearch() {
+  const form = byId('siteSearch');
+  const input = byId('siteSearchInput');
+  const status = byId('siteSearchStatus');
+  if (!form || !input || !status) return;
+  let lastHit = null;
+  const searchable = () => [...document.querySelectorAll(
+    '.discover-card, .magazine-card, .schedule-card, .post-card, .creator-row, .channel-card, .ad-card, .radio-panel, .hero-radio-card'
+  )];
+  const clearHighlight = () => {
+    if (lastHit) lastHit.classList.remove('search-hit');
+    lastHit = null;
+  };
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const query = input.value.trim().toLocaleLowerCase('ar');
+    clearHighlight();
+    if (!query) {
+      status.textContent = 'اكتب كلمة للبحث أولًا.';
+      input.focus();
+      return;
+    }
+    const matches = searchable().filter((item) =>
+      item.textContent.toLocaleLowerCase('ar').includes(query)
+    );
+    if (!matches.length) {
+      status.textContent = 'لا توجد نتائج مطابقة. جرّب كلمة أخرى.';
+      return;
+    }
+    lastHit = matches[0];
+    lastHit.classList.add('search-hit');
+    status.textContent = `تم العثور على ${matches.length} نتيجة. انتقلت إلى أول نتيجة.`;
+    lastHit.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+  input.addEventListener('input', () => {
+    if (!input.value.trim()) {
+      clearHighlight();
+      status.textContent = '';
+    }
+  });
+  input.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      input.value = '';
+      clearHighlight();
+      status.textContent = '';
+    }
+  });
+}
+
 function init() {
-  initDialog(); initMenu();
+  initDialog(); initMenu(); initSearch();
   initFilters('.category-tab', '.discover-card', 'filter', 'category');
   initMagazine(); initStories(); initPosts(); initFollowing(); initFriendRequests(); initChat(); initChannels(); initAssistant(); readConfig();
 }
