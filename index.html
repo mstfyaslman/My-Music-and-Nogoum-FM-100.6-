@@ -20,6 +20,7 @@
       <a class="brand" href="#top" aria-label="MyMusic — MyMusic نجوم FM">
         <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
         <span class="brand-name">My<span>Music</span><small>على كيفك • اسمع وشاهد وتواصل</small></span>
+        <a class="brand-station" data-radio-home href="https://www.nogoumfm.net/" target="_blank" rel="noopener noreferrer" aria-label="موقع نجوم إف إم الرسمي">نجوم FM <b>100.6</b></a>
       </a>
       <button class="menu-toggle" type="button" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
       <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
@@ -31,6 +32,12 @@
   <nav class="station-nav" aria-label="روابط نجوم FM الرسمية">
     <a data-radio-live href="https://www.nogoumfm.net/live-radio-stream/" target="_blank" rel="noopener noreferrer"><span class="station-icon headphones">◖))</span> اسمع نجوم <b>100.6 FM</b></a>
     <a data-radio-home href="https://www.nogoumfm.net/" target="_blank" rel="noopener noreferrer"><span class="station-icon screen">▣</span> شاهد نجوم <span class="station-nav-small">الموقع الرسمي</span></a>
+    <form class="site-search" id="siteSearch" role="search">
+      <label for="siteSearchInput">ابحث في MyMusic</label>
+      <input id="siteSearchInput" type="search" maxlength="80" placeholder="ابحث عن موسيقى أو خبر أو قناة..." autocomplete="off">
+      <button type="submit" aria-label="تنفيذ البحث">بحث</button>
+      <output id="siteSearchStatus" class="site-search-status" aria-live="polite"></output>
+    </form>
   </nav>
   <div class="ticker" role="status" aria-label="شريط البث"><span class="ticker-label"><span class="live-dot"></span> على الهوا</span><div class="ticker-window"><p id="tickerText">MyMusic × نجوم FM 100.6 — تصور شراكة ومحتوى تجريبي</p></div><span class="ticker-frequency">100.6 FM</span></div>
 
@@ -103,7 +110,7 @@
 
     <section class="partnership-section" id="partners" aria-labelledby="partnersTitle"><div class="section-wrap partnership-inner"><div><p class="eyebrow">مقترح للتعاون</p><h2 id="partnersTitle">MyMusic × نجوم FM 100.6</h2><p>نموذج أولي للنقاش والتطوير مع المحطة. استخدام الاسم للتعريف بالمقترح لا يعني اعتماد الشراكة أو تفويضًا باستخدام الهوية الرسمية.</p></div><div class="partner-links"><a data-radio-home href="https://www.nogoumfm.net/" target="_blank" rel="noopener noreferrer"><span>نجوم FM</span><b>الموقع الرسمي <span aria-hidden="true">↗</span></b></a><a data-radio-live href="https://www.nogoumfm.net/live-radio-stream/" target="_blank" rel="noopener noreferrer"><span>نجوم FM 100.6</span><b>صفحة الاستماع <span aria-hidden="true">↗</span></b></a><a data-mymusic href="https://mymusic-egypt.pages.dev/" target="_blank" rel="noopener noreferrer"><span>MyMusic Egypt</span><b>الموقع المنشور <span aria-hidden="true">↗</span></b></a></div></div></section>
   </main>
-  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand-name">My<span>Music</span><small>تصور شراكة</small></span></a><p>تصور تجريبي مستقل وغير معتمد من نجوم FM.</p><a href="#partners">الروابط الرسمية <span aria-hidden="true">↑</span></a></div><div class="footer-bottom">MyMusic × نجوم FM 100.6 • مسودة للعرض</div></footer>
+  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand-name">My<span>Music</span><small>اسمع • شاهد • تواصل</small></span></a><p>تصور تجريبي مستقل وغير معتمد من نجوم FM.</p><a href="#partners">الروابط الرسمية <span aria-hidden="true">↑</span></a></div><div class="footer-bottom">MyMusic × نجوم FM 100.6 • مسودة للعرض</div></footer>
 
   <div class="bottom-player" role="region" aria-label="رابط البث الرسمي"><div class="bottom-player-brand"><span class="mini-radio-icon">♫</span><span><b>نجوم FM</b><small>100.6 • رابط رسمي</small></span></div><div class="bottom-player-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><a class="button button-player" data-radio-live href="https://www.nogoumfm.net/live-radio-stream/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span><span>افتح البث</span></a></div>
   <dialog class="feature-dialog" id="featureDialog" aria-labelledby="dialogTitle"><div class="dialog-content"><button class="dialog-close" type="button" aria-label="إغلاق">×</button><span class="dialog-symbol" aria-hidden="true">♫</span><h2 id="dialogTitle">MyMusic</h2><p id="dialogMessage"></p><button class="button button-secondary dialog-ok" type="button">حسنًا</button></div></dialog>
