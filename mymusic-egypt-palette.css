@@ -1,0 +1,50 @@
+/* MyMusic Egypt — approved purple / pink / cyan palette; layout and behavior remain intact. */
+:root{
+ --n:#32104f;
+ --d:#160a27;
+ --bg:#100719;
+ --pu:#4b176b;
+ --c:#C2185B;
+ --g:#FFD21F;
+ --a:#35C5F0;
+ --l:#fff;
+ --p:rgba(160,32,240,.14);
+ --b:rgba(242,85,150,.30);
+}
+body{background:
+ radial-gradient(ellipse at 82% 0%,rgba(160,32,240,.30),transparent 34rem),
+ radial-gradient(ellipse at 8% 28%,rgba(194,24,91,.17),transparent 32rem),
+ linear-gradient(155deg,#100719 0%,#1b0b2c 48%,#32104f 100%);color:#fff}
+.site-header{background:rgba(22,10,39,.94);border-bottom:2px solid #C2185B}
+.brand-name>span,h1 span{color:#F25596}
+.brand-mark span{background:#FFD21F}
+.brand-mark span+span{background:#F25596}
+.header-live,.button-primary,.button-player,.button-ad{background:linear-gradient(110deg,#A020F0,#C2185B);color:#fff;border:1px solid rgba(242,85,150,.45)}
+.button-secondary{border-color:#35C5F0;color:#fff}
+.proposal-ribbon{background:linear-gradient(90deg,#A020F0,#C2185B);color:#fff}
+.station-nav{background:#160a27}
+.station-nav a{border-color:rgba(242,85,150,.25)}
+.ticker{background:linear-gradient(90deg,#32104f,#6b145c);color:#fff}
+.panel,.discover-card,.ad-card,.magazine-card,.partner-links a{background:linear-gradient(145deg,rgba(75,23,107,.88),rgba(22,10,39,.96));border-color:rgba(242,85,150,.25)}
+.hero-radio-card{background:radial-gradient(circle at 85% 12%,rgba(53,197,240,.18),transparent 16rem),linear-gradient(145deg,#4b176b,#160a27 72%);border-color:rgba(53,197,240,.5);box-shadow:0 12px 42px rgba(160,32,240,.2)}
+.radio-play{background:linear-gradient(135deg,#A020F0,#C2185B);color:#fff;box-shadow:0 0 0 8px rgba(160,32,240,.13)}
+.radio-spectrum i,.bottom-player-wave i,.signal-bars i{background:#35C5F0}
+i:nth-child(4n){background:#FFD21F!important}
+.cover-art,.videos i{background:linear-gradient(135deg,#A020F0,#C2185B);color:#fff}
+.cover-coral{background:#C2185B}
+.cover-amber{background:#A020F0}
+.cover-green{background:#087f8c}
+.story-ring{background:#32104f;border-color:#F25596;box-shadow:0 0 0 2px #FFD21F}
+.post-avatar,.creator-avatar{background:linear-gradient(135deg,#A020F0,#C2185B);color:#fff}
+.post-body>p{background:linear-gradient(135deg,#32104f,#4b176b)}
+[aria-pressed=true],.is-active{background:#C2185B;color:#fff}
+.community-section h2,.channels-section h2,#studio h2,.head{background:linear-gradient(90deg,#A020F0,#C2185B);color:#fff}
+.banner{background:linear-gradient(90deg,#32104f,#A020F0 55%,#C2185B);border:1px solid rgba(242,85,150,.3)}
+.bottom-player{background:#160a27;border-top:2px solid #35C5F0}
+.social-nav{background:#241039;border-top:1px solid rgba(242,85,150,.3)}
+dialog{background:#241039;border-color:#35C5F0;color:#fff}
+.toast{background:#FFD21F;color:#160a27}
+input,select,textarea{background:#160a27;border-color:rgba(242,85,150,.35);color:#fff}
+button:focus-visible,a:focus-visible,:focus-visible{outline-color:#35C5F0}
+a:hover{color:#35C5F0}
+@media(max-width:720px){.main-nav.open{background:#160a27}}
