@@ -216,6 +216,16 @@ body{padding-bottom:120px}.toast{bottom:125px}
   <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand-name">My<span>Music</span><small>تصور شراكة</small></span></a><p>تصور تجريبي مستقل وغير معتمد من نجوم FM.</p><a href="#partners">الروابط الرسمية <span aria-hidden="true">↑</span></a></div><div class="footer-bottom">MyMusic × نجوم FM 100.6 • مسودة للعرض</div></footer>
 
   <nav class="social-nav" aria-label="التواصل"><a href="#community">⌂ الرئيسية</a><a href="#watch">▶ شاهد</a><a href="#studio">＋ انشر</a><a href="#channels">◉ قنواتي</a><a href="#radio">♫ الراديو</a></nav><div class="bottom-player" role="region" aria-label="رابط البث الرسمي"><div class="bottom-player-brand"><span class="mini-radio-icon">♫</span><span><b>نجوم FM</b><small>100.6 • رابط رسمي</small></span></div><div class="bottom-player-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><a class="button button-player" data-radio-live href="https://www.nogoumfm.net/live-radio-stream/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span><span>افتح البث</span></a></div>
+  <!-- Additive in-site Nogoum FM viewer; existing site sections and links remain intact. -->
+  <dialog id="nogoumViewer" aria-labelledby="nogoumViewerTitle" style="width:min(96vw,1100px);max-width:1100px;height:min(88vh,820px);padding:12px;overflow:hidden">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <h2 id="nogoumViewerTitle" style="margin:0;font-size:20px">نجوم FM 100.6 داخل MyMusic</h2>
+      <button type="button" id="closeNogoumViewer" aria-label="إغلاق نافذة نجوم FM">إغلاق والعودة إلى MyMusic ✕</button>
+    </div>
+    <p style="margin:6px 0;font-size:13px">إذا لم يظهر الموقع هنا بسبب إعدادات الحماية لدى نجوم FM، استخدم زر فتح الموقع الرسمي.</p>
+    <iframe id="nogoumFrame" title="موقع نجوم FM الرسمي" src="about:blank" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="width:100%;height:calc(100% - 82px);min-height:280px;border:1px solid var(--b);border-radius:12px;background:#fff"></iframe>
+    <p style="margin:6px 0"><a id="nogoumFallback" href="https://www.nogoumfm.net/" target="_blank" rel="noopener noreferrer" style="color:var(--a);font-weight:800">فتح موقع نجوم FM الرسمي في صفحة مستقلة ↗</a></p>
+  </dialog>
   <dialog class="feature-dialog" id="featureDialog" aria-labelledby="dialogTitle"><div class="dialog-content"><button class="dialog-close" type="button" aria-label="إغلاق">×</button><span class="dialog-symbol" aria-hidden="true">♫</span><h2 id="dialogTitle">MyMusic</h2><p id="dialogMessage"></p><button class="button button-secondary dialog-ok" type="button">حسنًا</button></div></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -271,6 +281,23 @@ q('#add').onsubmit=e=>{e.preventDefault();const u=q('#src').value;if(tab==='ال
 q('#ai').onclick=()=>{q('#item').value='نقاش: ما الأغنية التي تمثل '+ch+'؟ ولماذا؟'};
 q('#mk').onsubmit=e=>{e.preventDefault();ch=q('#cn').value.trim();if(!ch)return;e.target.reset();shut();draw();q('#hub').scrollIntoView();say('تم إنشاء القناة التجريبية')};
 draw()})();
+
+// Additive internal viewer for the official Nogoum FM website.
+(()=> {
+  const viewer=document.getElementById('nogoumViewer');
+  const frame=document.getElementById('nogoumFrame');
+  const fallback=document.getElementById('nogoumFallback');
+  const close=()=>{if(viewer.open)viewer.close();frame.src='about:blank';};
+  document.querySelectorAll('a[data-radio-home]').forEach(a=>a.addEventListener('click',e=>{
+    e.preventDefault();
+    frame.src='https://www.nogoumfm.net/';
+    fallback.href='https://www.nogoumfm.net/';
+    if(!viewer.open)viewer.showModal();
+  }));
+  document.getElementById('closeNogoumViewer').addEventListener('click',close);
+  viewer.addEventListener('click',e=>{if(e.target===viewer)close();});
+  viewer.addEventListener('close',()=>{frame.src='about:blank';});
+})();
 </script>
 </body>
 </html>
